@@ -5,9 +5,9 @@ Software Engineer | Distributed Systems | Cloud & AI Engineering
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-7%2B%20Years-success?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Company-SAP%20Labs-0070F2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Location-Bangalore-orange?style=for-the-badge"/>
+  <img alt="7+ years of experience" src="https://img.shields.io/badge/Experience-7%2B%20Years-success?style=for-the-badge"/>
+  <img alt="SAP Labs" src="https://img.shields.io/badge/Company-SAP%20Labs-0070F2?style=for-the-badge"/>
+  <img alt="Bangalore" src="https://img.shields.io/badge/Location-Bangalore-orange?style=for-the-badge"/>
 </p>
 
 ---
@@ -151,22 +151,14 @@ Campus hostel delivery system built with Java, Spring Boot 3, Kafka, Redis, Dock
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aritra39514&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aritra39514&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aritra39514&theme=tokyonight&hide_border=true"/>
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Aritra39514&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
 ## 📈 Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Aritra39514&theme=tokyo-night)](https://github.com/Aritra39514)
+[View my GitHub contribution graph and recent activity](https://github.com/Aritra39514#js-contribution-activity-description).
 
 ---
 
