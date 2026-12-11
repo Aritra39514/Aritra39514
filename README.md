@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Aritra Chakraborty</h1>
 
 <h3 align="center">
-Software Engineer | Distributed Systems | Cloud & AI Engineering
+Senior Software Engineer | Backend & Full Stack | Java · Spring Boot · Microservices · Distributed Systems
 </h3>
 
 <p align="center">
@@ -14,23 +14,19 @@ Software Engineer | Distributed Systems | Cloud & AI Engineering
 
 ## 🚀 About Me
 
-I am a passionate Software Engineer with 7+ years of
-experience in enterprise software development, backend
-engineering, cloud-native applications and distributed systems.
+Senior Software Engineer with **7+ years of experience** designing and delivering production-grade backend and full-stack systems across SAP Labs, Oracle and Tata Consultancy Services.
 
-My professional journey spans SAP Labs, Oracle and
-Tata Consultancy Services.
+At SAP Labs, I independently own backend architecture and delivery using Java 21 and RESTful microservices, from requirements and API contracts through production. My focus is on scalable distributed systems, API performance, SQL optimization and test-driven development.
 
-I enjoy solving complex engineering problems, designing
-scalable architectures and building reliable,
-high-performance software solutions.
+## 📈 Key Achievements
 
-- 🔭 Currently working at SAP Labs India
-- 🌱 Exploring distributed systems and agentic AI
-- ⚡ Interested in Java performance engineering
-- 🤖 Working with MCP servers and AI integrations
-- 💡 Passionate about system design and software craftsmanship
-- ☁️ Oracle Cloud Infrastructure Certified
+| Impact | Result |
+|---|---|
+| API performance at SAP Labs | ~25% improvement in response times |
+| API performance at Oracle | ~30% improvement |
+| Test coverage | ~80% at SAP Labs and Oracle |
+| Regression reduction at SAP Labs | ~20% |
+| Architecture ownership | End-to-end system design and delivery |
 
 ---
 
@@ -38,36 +34,29 @@ high-performance software solutions.
 
 ### Languages & Frameworks
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java 17/21](https://img.shields.io/badge/Java_17%2F21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Spring Framework](https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate / JPA](https://img.shields.io/badge/Hibernate_%2F_JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0070F2?style=for-the-badge)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ### Databases & Messaging
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-### Cloud & DevOps
+### Cloud, DevOps & Quality
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![SAP BTP](https://img.shields.io/badge/SAP_BTP-0070F2?style=for-the-badge&logo=sap&logoColor=white)
-
-### AI & Developer Productivity
-
-![MCP](https://img.shields.io/badge/MCP-181818?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![TDD](https://img.shields.io/badge/TDD-2D8A56?style=for-the-badge)
+![Agile / Scrum](https://img.shields.io/badge/Agile_%2F_Scrum-5C6BC0?style=for-the-badge)
 
 ---
 
@@ -75,66 +64,54 @@ high-performance software solutions.
 
 | Domain | Technologies & Concepts |
 |---|---|
-| Backend Engineering | Java 8/11/21, Spring Boot, Hibernate, JPA, REST APIs |
-| System Design | Microservices, Modular Monolith, Distributed Systems |
-| Performance Engineering | JVM, JFR, JMC, MAT, Memory Analysis |
-| Caching | Caffeine, Redis, Cache Invalidation, TTL |
-| Database Engineering | SQL, PostgreSQL, Oracle, Query Optimization |
-| Cloud Architecture | SAP BTP, AWS, OCI, Cloud Foundry, Multi-tenancy |
-| AI Engineering | MCP Servers, LLM Integration, Agentic AI |
-| Developer Tooling | VS Code, Eclipse, Language Server Protocol |
-| Reliability | Retry Mechanisms, Fault Tolerance, Observability |
-| Software Craftsmanship | SOLID, Design Patterns, TDD, Clean Code |
-| DevOps | Docker, Kubernetes, Jenkins, CI/CD |
+| Backend Engineering | Java 17/21, Spring Boot, Spring Framework, Spring MVC, Hibernate/JPA, REST APIs |
+| System Design | Distributed systems, microservice architecture, API design and service boundaries |
+| Design Patterns | Proxy, Factory, Strategy, Builder, Singleton, OOP, SOLID |
+| Database Engineering | MySQL, RDBMS design, SQL query optimization, index tuning, query execution analysis |
+| Cloud & Messaging | AWS core services, Apache Kafka |
+| Quality & Delivery | TDD, unit and integration testing, CI/CD, Git, Jira, Agile/Scrum |
+| Full Stack | Angular, Node.js, Java backend services |
 
 ---
 
 ## 👨‍💻 Professional Experience
 
-### SAP Labs India
+### SAP Labs
 
-**Software Engineer | Enterprise Cloud & Developer Tools**
+**Software Developer — Backend & Product Engineering**  
+*Aug 2024 – Present · Bangalore, India*
 
-- Developing enterprise-grade cloud applications.
-- Designing backend services and REST APIs.
-- Working on international electronic document exchange.
-- Improving application performance through caching,
-  pagination and optimized service-layer architecture.
-- Developing language server-based developer tooling.
-- Exploring AI-powered automation and MCP integrations.
-- Handling production incidents and root cause analysis.
+- Independently own system design, API contracts and delivery of Java 21 backend services from requirements through production.
+- Engineered high-performance REST APIs, improving response times by approximately 25%.
+- Applied GoF design patterns to improve modularity and maintainability.
+- Optimized RDBMS indexes, joins and SQL queries under high-concurrency production traffic.
+- Championed TDD, achieving approximately 80% code coverage and 20% regression reduction.
 
 ### Oracle
 
-**Software Engineer | Enterprise Applications**
+**Software Engineer — Enterprise Backend Services**  
+*Oct 2022 – Aug 2024 · Bangalore, India*
 
-- Java-based backend application development.
-- Enterprise application and database integration.
-- REST API development and cloud technologies.
-- Focus on reliability and maintainability.
+- Built enterprise-grade backend services with Java, Spring Boot and REST APIs under production SLAs.
+- Improved API performance by approximately 30% through profiling, data access refactoring and SQL optimization.
+- Designed distributed microservice boundaries and inter-service REST contracts.
+- Implemented unit and integration tests with approximately 80% coverage, enabling safer CI/CD releases.
 
-### Tata Consultancy Services
+### Tata Consultancy Services (TCS)
 
-**Software Engineer | Enterprise Product Development**
+**Software Engineer — Backend & Microservices**  
+*Jun 2019 – Aug 2022 · Kolkata, India*
 
-- Java full-stack application development.
-- Enterprise insurance and financial software solutions.
-- Backend business logic and database integration.
-- Application maintenance and performance improvement.
+- Developed full-stack web applications and Java backend microservices for enterprise clients.
+- Built distributed service integrations with exception handling, input validation and retry logic.
+- Mentored junior engineers on clean code and Agile practices.
 
 ---
 
-## 🏗️ Areas of Interest
+## 🎓 Education
 
-- High-Level and Low-Level System Design
-- Distributed Systems and Database Internals
-- Java Concurrency and Multithreading
-- Event-Driven Architecture
-- High Availability and Fault Tolerance
-- JVM Performance and Memory Management
-- Cloud-Native Application Architecture
-- AI Agents and Model Context Protocol
-- Open Source and OpenJDK
+**B.Tech — Computer Science & Engineering**  
+Netaji Subhash Engineering College, Kolkata · 2015–2019
 
 ---
 
@@ -143,6 +120,8 @@ high-performance software solutions.
 ### 🛒 QuickKart
 
 Campus hostel delivery system built with Java, Spring Boot 3, Kafka, Redis, Docker, Kubernetes and React.
+
+*Personal project — technologies listed in the project repository.*
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Aritra39514/QuickKart)
 
