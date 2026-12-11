@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Aritra Chakraborty</h1>
 
 <h3 align="center">
-Senior Software Engineer | Backend & Full Stack | Java · Spring Boot · Microservices · Distributed Systems
+Senior Software Engineer | Backend & Distributed Systems | Cloud & AI Engineering
 </h3>
 
 <p align="center">
@@ -18,19 +18,14 @@ Senior Software Engineer with **7+ years of experience** designing and deliverin
 
 At SAP Labs, I independently own backend architecture and delivery using Java 21 and RESTful microservices, from requirements and API contracts through production. My focus is on scalable distributed systems, API performance, SQL optimization and test-driven development.
 
-## 📈 Key Achievements
-
-| Impact | Result |
-|---|---|
-| API performance at SAP Labs | ~25% improvement in response times |
-| API performance at Oracle | ~30% improvement |
-| Test coverage | ~80% at SAP Labs and Oracle |
-| Regression reduction at SAP Labs | ~20% |
-| Architecture ownership | End-to-end system design and delivery |
+- 🔭 Currently working at SAP Labs on Java 21 backend architecture and product engineering.
+- ⚡ Focused on system design, API performance and SQL optimization.
+- 🧪 Advocate for test-driven development and maintainable software.
+- 🤖 Working with generative AI, LLM integrations, MCP servers and agentic development.
 
 ---
 
-## 💻 Technical Skills
+## 💻 Technology Stack
 
 ### Languages & Frameworks
 
@@ -58,6 +53,16 @@ At SAP Labs, I independently own backend architecture and delivery using Java 21
 ![TDD](https://img.shields.io/badge/TDD-2D8A56?style=for-the-badge)
 ![Agile / Scrum](https://img.shields.io/badge/Agile_%2F_Scrum-5C6BC0?style=for-the-badge)
 
+
+### AI & Developer Productivity
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-8A2BE2?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-181818?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-0F766E?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
 ---
 
 ## ⚙️ Engineering Expertise
@@ -71,6 +76,7 @@ At SAP Labs, I independently own backend architecture and delivery using Java 21
 | Cloud & Messaging | AWS core services, Apache Kafka |
 | Quality & Delivery | TDD, unit and integration testing, CI/CD, Git, Jira, Agile/Scrum |
 | Full Stack | Angular, Node.js, Java backend services |
+| AI Engineering | Generative AI, LLM integration, MCP servers, agentic AI and developer automation |
 
 ---
 
@@ -108,10 +114,41 @@ At SAP Labs, I independently own backend architecture and delivery using Java 21
 
 ---
 
+## 📈 Key Achievements
+
+| Impact | Result |
+|---|---|
+| API performance at SAP Labs | ~25% improvement in response times |
+| API performance at Oracle | ~30% improvement |
+| Test coverage | ~80% at SAP Labs and Oracle |
+| Regression reduction at SAP Labs | ~20% |
+| Architecture ownership | End-to-end system design and delivery |
+
+---
+
+## 🤖 AI Engineering & Agentic Development
+
+- **Model Context Protocol (MCP):** building integrations that connect AI assistants to tools, services and contextual data.
+- **LLM integration:** exploring how large language models can be integrated into backend workflows and developer tooling.
+- **Agentic AI:** working with tool-enabled agents and multi-step automation for software engineering tasks.
+- **AI-assisted development:** using GitHub Copilot and Claude for coding, refactoring, debugging and productivity.
+
+---
+
 ## 🎓 Education
 
 **B.Tech — Computer Science & Engineering**  
 Netaji Subhash Engineering College, Kolkata · 2015–2019
+
+---
+
+## 🏗️ Areas of Interest
+
+- Distributed systems and microservice architecture
+- Java concurrency, API performance and database optimization
+- Event-driven architecture and fault-tolerant services
+- Cloud-native application design
+- Generative AI, MCP and agentic software development
 
 ---
 
